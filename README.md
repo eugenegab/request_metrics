@@ -21,7 +21,7 @@
 ### Клонируйте репозиторий
 
 ```bash
-git clone <repository_url>
+git clone https://github.com/eugenegab/request_metrics
 cd request_metrics
 ```
 
